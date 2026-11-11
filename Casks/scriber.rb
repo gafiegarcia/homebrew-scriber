@@ -1,6 +1,6 @@
 cask "scriber" do
-  version "0.9.7"
-  sha256 "916c3ce65244c395a4af144ab1739e0a40f05050c4cecd8fb1524b92a020a796"
+  version "0.10.0"
+  sha256 "8dd60d203f2aeaa29da768beea8a6c13d1eed6c894c7c5b5387de8a155112291"
 
   url "https://github.com/gafiegarcia/scriber/releases/download/v#{version}/Scriber-#{version}.dmg"
   name "Scriber"
@@ -12,6 +12,9 @@ cask "scriber" do
     strategy :github_latest
   end
 
+  # Scriber updates itself through Sparkle, from the appcast published with
+  # each release, so Homebrew does not need to.
+  auto_updates true
   depends_on macos: :tahoe
   depends_on arch: :arm64
 
