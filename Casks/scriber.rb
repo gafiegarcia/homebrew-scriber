@@ -1,6 +1,6 @@
 cask "scriber" do
-  version "0.10.1"
-  sha256 "ccec31048488964e5222d01434b32773a018b109edeae684c1c82bec2e342af4"
+  version "0.11.0"
+  sha256 "5c6112d891c6660095bc9b7cadf3d294186dbf84b3c4c20c312ab183b3abe3db"
 
   url "https://github.com/gafiegarcia/scriber/releases/download/v#{version}/Scriber-#{version}.dmg"
   name "Scriber"
